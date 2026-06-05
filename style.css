@@ -1,0 +1,330 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap');
+
+/* ── VARIABLES GLOBALES ────────────────────────────────────────────── */
+:root {
+    --cream:       #F7F4EF;
+    --cream-dark:  #EDE8DF;
+    --ink:         #1A1A2E;
+    --ink-mid:     #2D3561;
+    --ink-soft:    #4A5280;
+    --ink-muted:   #7A82A6;
+    --amber:       #C9893A;
+    --amber-light: #F0B86A;
+    --amber-pale:  #FDF3E3;
+    --teal:        #1D6E6E;
+    --red-data:    #C0392B;
+    --border:      #DDD7CE;
+    --shadow-sm:   0 2px 8px rgba(26,26,46,0.06);
+    --shadow-md:   0 8px 32px rgba(26,26,46,0.10);
+    --font-display: 'DM Serif Display', Georgia, serif;
+    --font-body:    'Instrument Sans', system-ui, sans-serif;
+    --font-mono:    'Space Mono', monospace;
+}
+
+/* ── RESET STREAMLIT ───────────────────────────────────────────────── */
+.stApp {
+    background-color: var(--cream) !important;
+}
+
+.block-container {
+    max-width: 860px !important;
+    padding: 0 2rem 8rem !important;
+    margin: 0 auto !important;
+    font-family: var(--font-body) !important;
+    color: var(--ink) !important;
+}
+
+/* Ocultar elementos UI de Streamlit */
+#MainMenu, footer, header,
+.stDeployButton, [data-testid="stToolbar"],
+[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+/* ── HÉROE / PORTADA ───────────────────────────────────────────────── */
+.hero-section {
+    padding: 5rem 0 3rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 4rem;
+}
+
+.hero-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 1.5rem;
+}
+
+.main-title {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 400;
+    line-height: 1.05;
+    color: var(--ink);
+    margin: 0 0 1rem;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+}
+
+.hero-divider {
+    width: 60px;
+    height: 3px;
+    background: var(--amber);
+    margin: 0 auto;
+}
+
+/* ── CABECERA DE CAPÍTULO ──────────────────────────────────────────── */
+.chapter-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1.25rem;
+    margin: 4.5rem 0 1.75rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.chapter-number {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--amber);
+    letter-spacing: 0.12em;
+    flex-shrink: 0;
+    padding: 3px 8px;
+    border: 1.5px solid var(--amber);
+    border-radius: 3px;
+}
+
+.chapter-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+    font-weight: 400;
+    color: var(--ink);
+    margin: 0;
+    line-height: 1.2;
+    border: none !important;
+    padding: 0 !important;
+}
+
+/* ── SUBTÍTULOS DE SECCIÓN ─────────────────────────────────────────── */
+.section-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--ink-mid);
+    margin: 3rem 0 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--amber);
+}
+
+/* ── TEXTO NARRATIVO ───────────────────────────────────────────────── */
+.story-text {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    line-height: 1.85;
+    color: var(--ink-soft);
+    margin-bottom: 1.75rem;
+}
+
+.story-text.lead-text {
+    font-size: 1.2rem;
+    color: var(--ink-mid);
+    font-weight: 400;
+}
+
+.story-text strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* ── CITA DESTACADA ────────────────────────────────────────────────── */
+.pull-quote {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.35rem;
+    line-height: 1.65;
+    color: var(--ink-mid);
+    border-left: 4px solid var(--amber);
+    padding: 1.5rem 2rem;
+    margin: 2.5rem 0;
+    background: var(--amber-pale);
+    border-radius: 0 8px 8px 0;
+}
+
+/* ── CALLOUT BOX ───────────────────────────────────────────────────── */
+.callout-box {
+    background: var(--ink);
+    color: var(--cream);
+    border-radius: 10px;
+    padding: 2rem;
+    height: 100%;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: var(--shadow-md);
+}
+
+.callout-icon {
+    font-size: 1.75rem;
+    margin-bottom: 0.25rem;
+}
+
+.callout-label {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--amber-light);
+    margin: 0;
+}
+
+.callout-text {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #C8CDE8;
+    margin: 0;
+}
+
+.callout-text strong {
+    color: #fff;
+}
+
+.callout-stat {
+    font-family: var(--font-mono);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--amber-light);
+    margin-top: 0.5rem;
+    line-height: 1;
+}
+
+.callout-stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--ink-muted);
+    letter-spacing: 0.08em;
+    margin: 0;
+}
+
+/* ── BARRA DE INSIGHT ──────────────────────────────────────────────── */
+.insight-bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background: var(--cream-dark);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.5rem;
+    margin: 1rem 0 2rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+}
+
+.insight-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.insight-bar p {
+    margin: 0;
+}
+
+.insight-bar strong {
+    color: var(--teal);
+    font-weight: 600;
+}
+
+/* ── BANNER DE CONCLUSIÓN ──────────────────────────────────────────── */
+.conclusion-banner {
+    background: var(--ink);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    margin: 2.5rem 0 2rem;
+    box-shadow: var(--shadow-md);
+    overflow-x: auto;
+}
+
+.conclusion-flow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.flow-item {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--cream);
+    background: rgba(255,255,255,0.08);
+    padding: 0.5rem 0.9rem;
+    border-radius: 6px;
+    white-space: nowrap;
+    letter-spacing: 0.03em;
+}
+
+.flow-item:last-child {
+    background: var(--amber);
+    color: var(--ink);
+}
+
+.flow-arrow {
+    color: var(--amber-light);
+    font-size: 1.1rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* ── NOTA AL PIE ───────────────────────────────────────────────────── */
+.footer-note {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    text-align: center;
+    letter-spacing: 0.06em;
+    padding: 2rem 0 1rem;
+    border-top: 1px solid var(--border);
+    margin-top: 3rem;
+    line-height: 1.8;
+}
+
+/* ── IFRAMES DATAWRAPPER ───────────────────────────────────────────── */
+iframe {
+    border-radius: 10px !important;
+    border: 1px solid var(--border) !important;
+    margin: 0.75rem 0 1.5rem !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+/* ── IMÁGENES ──────────────────────────────────────────────────────── */
+[data-testid="stImage"] img {
+    border-radius: 10px !important;
+    box-shadow: var(--shadow-md) !important;
+    border: 1px solid var(--border) !important;
+}
+
+/* ── COLUMNAS — espaciado correcto ─────────────────────────────────── */
+[data-testid="stHorizontalBlock"] {
+    align-items: center !important;
+    gap: 2rem !important;
+}
